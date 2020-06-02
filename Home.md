@@ -8,5 +8,5 @@
     * Byzantine Fault Tolerant Consensus algorithm
 
 
-# References:
+### References:
 * Blockchain Revolution by Don and Alan Tapscott
