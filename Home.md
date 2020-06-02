@@ -6,3 +6,8 @@
 
 ## References:
 * Blockchain Revolution by Don and Alan Tapscott
+  Consensus Systems:
+    * Proof Of Work
+    * Proof Of Elapsed Time
+    * Proof Of Stake
+    * Byzantine Fault Tolerant Consensus algorithm
