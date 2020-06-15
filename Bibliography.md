@@ -1,0 +1,1 @@
+* HW Wallets: https://medium.com/@hando.eilsen/asicvault-hardware-wallet-architecture-5541f347864
